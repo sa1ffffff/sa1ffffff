@@ -1,6 +1,6 @@
-<img src="assets/banner.svg" width="100%" alt="Saifullah Waseem, full-stack and Android developer. CS at NUST SEECS, Islamabad." />
+<img src="assets/banner.svg" width="100%" alt="Saifullah Waseem, full-stack and Android developer. Product intern at ImagineArt. CS at NUST SEECS, Islamabad." />
 
-I build web apps and Android apps that people use. Most of my time goes to **Safar**, a carpooling app for Pakistan, alongside algorithms in C++ and deep learning.
+I'm a product intern at [ImagineArt](https://www.imagine.art), and I build web apps and Android apps that people use. Outside work, most of my time goes to **Safar**, a carpooling app for Pakistan, alongside algorithms in C++ and deep learning.
 
 [Portfolio](https://saifullahwaseem.dev) · [LinkedIn](https://linkedin.com/in/saifullah-waseem) · [Email](mailto:saifullahwasim1@gmail.com)
 
